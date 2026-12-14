@@ -1,9 +1,26 @@
 # TEST RH
- 
+
 Plataforma web SaaS multi-empresa de **evaluación psicológica asistida por IA** para selección de personal. Automatiza la corrección de tests psicológicos, calcula el perfil del candidato, lo contrasta con el perfil requerido del puesto y genera un informe que el reclutador interpreta.
- 
-Proyecto de iniciativa propia del equipo, desarrollado como Trabajo Final Integrador (TFI) de la Tecnicatura Universitaria en Programación — UTN, Facultad Regional Resistencia.
- 
+
+> [!NOTE]
+> Trabajo Final Integrador de la Tecnicatura Universitaria en Programación, UTN Facultad Regional Resistencia.
+> Una idea propia del equipo, desarrollada a lo largo de la cursada 2026.
+
+**[Abrir la demo](https://testrh-web.onrender.com)** | **[Manual del reclutador](docs/manuales/manual-reclutador.md)** | **[Cuentas de prueba](docs/cuentas-demo.md)**
+
+<sub>La demo corre en el plan gratuito de Render: si estuvo inactiva, la primera carga tarda unos 50 segundos.</sub>
+
+## La app funcionando
+
+Capturas del 14 de diciembre de 2026, con la API y la web corriendo en local y los datos de demostración
+sembrados (`Demo:Sembrar`). Todos los datos son ficticios.
+
+| El reclutador entra a su espacio de trabajo | Tablero de procesos: postulaciones, etapas y avance |
+|---|---|
+| ![Inicio del reclutador dueño de Empresa Demo, con accesos al tablero, instrumentos y equipo](docs/img/app-reclutador-inicio.png) | ![Tablero con seis postulaciones, su puesto, etapa y evaluaciones](docs/img/app-tablero.png) |
+| **Perfil del candidato contra el perfil del puesto** | **El candidato ve sus evaluaciones y reuniones** |
+| ![Contraste del perfil del candidato con el rango requerido por el puesto, en gráfico radar](docs/img/app-perfil-vs-puesto.png) | ![Portal del candidato con sus evaluaciones asignadas, próximas reuniones y reporte devolutivo](docs/img/app-portal-candidato.png) |
+
 ## Principio rector
  
 > **El sistema evidencia y explica; decide el reclutador.**
